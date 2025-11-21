@@ -1,0 +1,14 @@
+CREAR PROYECTO DE REACT
+npm create vite@latest
+
+Crear red 
+docker network create preexam-net
+
+Crear volumen 
+docker volume create preexam-volume
+
+levantar servicios
+docker compose up --build -d
+
+Detener/bajar Servicios
+docker compose down
